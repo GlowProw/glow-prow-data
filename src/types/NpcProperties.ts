@@ -11,16 +11,17 @@ export interface SlotWorker {
 }
 
 export type NpcSlots = {
-    container?: SlotContainers | unknown
-} | {
-    worker: SlotWorker | unknown
-} | {
-    grill?: SlotGrillPorts | unknown,
-} | {
-    upgradeShips?: boolean,
-    craftNewShips?: boolean,
-    manageShips?: boolean,
-    upgradeShipCosmetic?: boolean
+    container?: SlotContainers | unknown;
+    worker?: SlotWorker | unknown;
+    grill?: SlotNpcBase | unknown;
+    weaponBlueprint?: SlotNpcBase | unknown;
+    shipCosmetics?: SlotNpcBase | unknown;
+    captainCosmetics?: SlotNpcBase | unknown;
+    upgradeShips?: boolean;
+    craftNewShips?: boolean;
+    manageShips?: boolean;
+    upgradeShipCosmetic?: boolean;
+    [key: string]: any;
 }
 
 export type NpcType = 'npc' | 'structure'

@@ -14043,7 +14043,6 @@
         "blueprint": "smugglerPassPinnacleStore",
         "obtainable": [
             "smugglerPass",
-            "smugglerPassPinnacleStore",
             "maelstromCannonStrongbox"
         ],
         "value": 1,
@@ -14069,7 +14068,7 @@
             "silver": 3300
         },
         "dateAdded": "2025-07-15",
-        "lastUpdated": "2026-08-18"
+        "lastUpdated": "2026-12-08"
     },
     "ashbreaker": {
         "id": "ashbreaker",
@@ -15041,12 +15040,12 @@
             "electric": 0,
             "toxic": 0
         },
-        "obtainable": "smugglerPass",
+        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
         "perks": [
             "windcaller"
         ],
         "dateAdded": "2025-10-21",
-        "lastUpdated": "2025-10-21"
+        "lastUpdated": "2026-12-08"
     },
     "sumuSunder": {
         "id": "sumuSunder",
@@ -15127,12 +15126,12 @@
         "value": 1,
         "weight": 250,
         "gearScore": 35,
-        "obtainable": "smugglerPass",
+        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
         "perks": [
             "siphonFurnace"
         ],
         "dateAdded": "2025-10-21",
-        "lastUpdated": "2025-10-21"
+        "lastUpdated": "2026-12-08"
     },
     "causticSpallStation": {
         "id": "causticSpallStation",
@@ -16520,7 +16519,7 @@
         "type": "culverin",
         "rarity": "epic",
         "season": "shatteredSeas",
-        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
+        "obtainable": "smugglerPass",
         "value": 1,
         "weight": 500,
         "gearScore": 91,
@@ -16535,7 +16534,7 @@
             "piercing3"
         ],
         "dateAdded": "2026-05-12",
-        "lastUpdated": "2026-05-12"
+        "lastUpdated": "2026-12-08"
     },
     "atmasToll": {
         "id": "atmasToll",
@@ -16950,7 +16949,7 @@
         "type": "culverin",
         "rarity": "epic",
         "season": "crimsonWaters",
-        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
+        "obtainable": "smugglerPass",
         "value": 1,
         "weight": 500,
         "gearScore": 91,
@@ -16966,7 +16965,7 @@
             "combustion1"
         ],
         "dateAdded": "2026-08-18",
-        "lastUpdated": "2026-08-18"
+        "lastUpdated": "2026-12-08"
     },
     "drowningHellion": {
         "id": "drowningHellion",
@@ -17370,5 +17369,266 @@
         "weight": 100,
         "dateAdded": "2026-09-15",
         "lastUpdated": "2026-09-15"
+    },
+    "thunderstrike": {
+        "id": "thunderstrike",
+        "type": "culverin",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
+        "value": 1,
+        "weight": 500,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 1394,
+        "rateOfFire": 150,
+        "reloadSpeed": 6000,
+        "optimalRange": 600,
+        "projectileSpeed": 210,
+        "perks": [
+            "conductor",
+            "electric2"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "skyBlazer": {
+        "id": "skyBlazer",
+        "type": "longGun",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "warEffortReward",
+        "value": 1,
+        "weight": 500,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 2255,
+        "rateOfFire": 600,
+        "reloadSpeed": 7200,
+        "optimalRange": 1000,
+        "projectileSpeed": 350,
+        "required": {},
+        "perks": [
+            "conflagration",
+            "tearing3",
+            "burning1"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "tidemender": {
+        "id": "tidemender",
+        "type": "torpedo",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "warEffortReward",
+        "value": 1,
+        "weight": 500,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 1435,
+        "rateOfFire": 0,
+        "reloadSpeed": 4500,
+        "optimalRange": 675,
+        "projectileSpeed": 75,
+        "perks": [
+            "bailOut",
+            "allyHoming",
+            "repair2"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "regicide": {
+        "id": "regicide",
+        "type": "torpedo",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": [
+            "azuriteLodestoneSaintAnne",
+            "adeptAzureStrongbox",
+            "eventPass",
+            "ascendedRegicideChest",
+            "ascendedAzureSolsticeEventCache"
+        ],
+        "value": 1,
+        "weight": 500,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 1845,
+        "rateOfFire": 0,
+        "reloadSpeed": 6000,
+        "optimalRange": 675,
+        "projectileSpeed": 45,
+        "perks": [
+            "kingbreaker",
+            "arming",
+            "combustion3"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "soulReaverMortar": {
+        "id": "soulReaverMortar",
+        "type": "mortar",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "williamBlackwoodSeasonalItemTrialsOfTheAbyss",
+        "value": 1,
+        "weight": 1000,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 10660,
+        "rateOfFire": 0,
+        "reloadSpeed": 20000,
+        "optimalRange": 600,
+        "timeToTarget": 5750,
+        "blastRadius": 50,
+        "required": {},
+        "perks": [
+            "infernalMending",
+            "burning3",
+            "blast",
+            "noDefaultCrit"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "warAria": {
+        "id": "warAria",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "type": "armor",
+        "value": 1,
+        "weight": 500,
+        "gearScore": 297,
+        "armor": 1150,
+        "damageMitigation": {
+            "explosive": 0.2,
+            "flooding": 0.2,
+            "fire": 0.05,
+            "tearing": 0,
+            "piercing": 0.05,
+            "electric": 0.05,
+            "toxic": 0.05
+        },
+        "obtainable": "factionWarEffortReward",
+        "perks": [
+            "conquerorsBallad"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "sinewsOfSteel": {
+        "id": "sinewsOfSteel",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "type": "armor",
+        "value": 1,
+        "weight": 500,
+        "gearScore": 297,
+        "armor": 1250,
+        "damageMitigation": {
+            "explosive": 0.3,
+            "flooding": 0.2,
+            "fire": 0,
+            "tearing": 0,
+            "piercing": 0.2,
+            "electric": 0,
+            "toxic": 0
+        },
+        "obtainable": "smugglerPass",
+        "perks": [
+            "ironVisage"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "deathDealersTable": {
+        "id": "deathDealersTable",
+        "type": "majorFurniture",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "value": 1,
+        "weight": 250,
+        "gearScore": 35,
+        "obtainable": "williamBlackwoodSeasonalItemTrialsOfTheAbyss",
+        "perks": [
+            "deathDealersTable"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "guardiansKnell": {
+        "id": "guardiansKnell",
+        "type": "majorFurniture",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "value": 1,
+        "weight": 250,
+        "gearScore": 35,
+        "obtainable": "smugglerPass",
+        "perks": [
+            "guardiansKnell"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "hippoNugget": {
+        "id": "hippoNugget",
+        "type": "consumable",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "weight": 10,
+        "buffDuration": 1800,
+        "required": {},
+        "perks": [
+            "hippoNugget"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "teulingsArmorChest2": {
+        "id": "teulingsArmorChest2",
+        "rarity": "epic",
+        "season": "crimsonWaters",
+        "type": "chest",
+        "value": 1,
+        "weight": 100,
+        "obtainable": "smugglerPassPinnacleStore",
+        "required": {
+            "smugglersMark": 3
+        },
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "teulingsFurnitureChest2": {
+        "id": "teulingsFurnitureChest2",
+        "rarity": "epic",
+        "season": "crimsonWaters",
+        "type": "chest",
+        "value": 1,
+        "weight": 100,
+        "obtainable": "smugglerPassPinnacleStore",
+        "required": {
+            "smugglersMark": 3
+        },
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "teulingsWeaponChest2": {
+        "id": "teulingsWeaponChest2",
+        "rarity": "epic",
+        "season": "crimsonWaters",
+        "type": "chest",
+        "value": 1,
+        "weight": 100,
+        "obtainable": "smugglerPassPinnacleStore",
+        "required": {
+            "smugglersMark": 4
+        },
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

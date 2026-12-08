@@ -554,6 +554,16 @@
       "shop"
     ],
     "season": "release",
+    "slots": {
+      "weaponBlueprint": {
+        "data": [
+          "tearingLongGun1",
+          "tearingLongGun2",
+          "tearingLongGun3",
+          "farscourge3"
+        ]
+      }
+    },
     "location": [
       "ruinedLighthouse",
       "kelelawarChamber"
@@ -567,6 +577,16 @@
       "shop"
     ],
     "season": "release",
+    "slots": {
+      "weaponBlueprint": {
+        "data": [
+          "tearingLongGun1",
+          "tearingLongGun2",
+          "tearingLongGun3",
+          "farscourge3"
+        ]
+      }
+    },
     "location": [
       "ruinedLighthouse"
     ]

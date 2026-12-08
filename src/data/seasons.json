@@ -54,5 +54,10 @@
         "id": "crimsonWaters",
         "startDate": "2026-08-18",
         "endDate": "2026-12-08"
+    },
+    "trialsOfTheAbyss": {
+        "id": "trialsOfTheAbyss",
+        "startDate": "2026-12-08",
+        "endDate": "2027-03-02"
     }
 }

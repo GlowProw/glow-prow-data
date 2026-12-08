@@ -1927,5 +1927,93 @@
     "wraithbloom": {
         "id": "wraithbloom",
         "type": "player"
+    },
+    "merryDeadman": {
+        "id": "merryDeadman",
+        "type": "ship"
+    },
+    "abyssTemplar": {
+        "id": "abyssTemplar",
+        "type": "ship"
+    },
+    "boneriven": {
+        "id": "boneriven",
+        "type": "ship"
+    },
+    "madMarrow": {
+        "id": "madMarrow",
+        "type": "ship"
+    },
+    "theOrderOfAsh": {
+        "id": "theOrderOfAsh",
+        "type": "ship"
+    },
+    "risenRogue": {
+        "id": "risenRogue",
+        "type": "ship"
+    },
+    "lastLament": {
+        "id": "lastLament",
+        "type": "ship"
+    },
+    "drownedLegion": {
+        "id": "drownedLegion",
+        "type": "ship"
+    },
+    "merryDeadmanCaptain": {
+        "id": "merryDeadmanCaptain",
+        "type": "player"
+    },
+    "theOrderOfAshCaptain": {
+        "id": "theOrderOfAshCaptain",
+        "type": "player"
+    },
+    "abyssTemplarCaptain": {
+        "id": "abyssTemplarCaptain",
+        "type": "player"
+    },
+    "deathless": {
+        "id": "deathless",
+        "type": "player"
+    },
+    "callOfTheHydraCaptain": {
+        "id": "callOfTheHydraCaptain",
+        "type": "player"
+    },
+    "reignOfFlame": {
+        "id": "reignOfFlame",
+        "type": "ship"
+    },
+    "reignOfFlameCaptain": {
+        "id": "reignOfFlameCaptain",
+        "type": "player"
+    },
+    "cocosBounty": {
+        "id": "cocosBounty",
+        "type": "ship"
+    },
+    "bladesAndBounties": {
+        "id": "bladesAndBounties",
+        "type": "ship"
+    },
+    "unleashedDemon": {
+        "id": "unleashedDemon",
+        "type": "ship"
+    },
+    "smugglersCreed": {
+        "id": "smugglersCreed",
+        "type": "ship"
+    },
+    "laughingTide": {
+        "id": "laughingTide",
+        "type": "ship"
+    },
+    "laughingTideCaptain": {
+        "id": "laughingTideCaptain",
+        "type": "player"
+    },
+    "unleashedDemonCaptain": {
+        "id": "unleashedDemonCaptain",
+        "type": "player"
     }
 }

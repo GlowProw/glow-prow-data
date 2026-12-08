@@ -34,37 +34,27 @@ export class Npc extends BaseType {
         return this
     }
 
-    // Static method to create a Npc instance from raw data
+    /**
+     * 从原始 JSON 数据构建 Npc 实体对象
+     *
+     * @param key 实体键名
+     * @param rawData 原始数据字典
+     */
     public static fromRawData(key: string, rawData: any): Npc {
         const season = rawData.season as keyof typeof Seasons;
-        const slots: any = {};
+        const slots: any = rawData?.slots ? { ...rawData.slots } : {};
 
-        if (rawData?.slots?.container !== undefined) {
+        if (rawData?.slots?.container?.data) {
             slots.container = {
-                ...rawData?.slots?.container,
-                data: rawData.slots.container.data.map((_item: string) => Items[_item as keyof typeof Items])
+                ...rawData.slots.container,
+                data: rawData.slots.container.data.map((_item: any) => typeof _item === 'string' ? (Items[_item as keyof typeof Items] || { id: _item }) : _item)
             };
         }
-        if (rawData?.slots?.worker !== undefined) {
+        if (rawData?.slots?.worker?.data) {
             slots.worker = {
-                ...rawData?.slots?.worker,
-                data: rawData.slots.worker.data.map((_item: string) => Materials[_item as keyof typeof Materials])
+                ...rawData.slots.worker,
+                data: rawData.slots.worker.data.map((_item: any) => typeof _item === 'string' ? (Materials[_item as keyof typeof Materials] || { id: _item }) : _item)
             };
-        }
-        if (rawData?.slots?.grill !== undefined) {
-            slots.grill = rawData.slots.grill;
-        }
-        if (rawData?.slots?.upgradeShips !== undefined) {
-            slots.upgradeShips = rawData.slots.upgradeShips;
-        }
-        if (rawData?.slots?.craftNewShips !== undefined) {
-            slots.craftNewShips = rawData.slots.craftNewShips;
-        }
-        if (rawData?.slots?.manageShips !== undefined) {
-            slots.manageShips = rawData.slots.manageShips;
-        }
-        if (rawData?.slots?.upgradeShipCosmetic !== undefined) {
-            slots.upgradeShipCosmetic = rawData.slots.upgradeShipCosmetic;
         }
 
         return new Npc(
@@ -76,7 +66,7 @@ export class Npc extends BaseType {
             rawData.location,
             new Date(rawData.dateAdded),
             new Date(rawData.lastUpdated),
-            Object.keys(slots).length > 0 ? slots : undefined,
+            slots && Object.keys(slots).length > 0 ? slots : undefined,
         );
     }
 
