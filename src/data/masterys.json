@@ -25783,8 +25783,8 @@
         "ring": 0,
         "direction": "",
         "position": {
-          "x": 0,
-          "y": -1018
+          "x": 3,
+          "y": -825
         },
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -26084,8 +26084,8 @@
         "ring": 0,
         "direction": "",
         "position": {
-          "x": 0,
-          "y": -827
+          "x": 4,
+          "y": -713
         },
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -26105,7 +26105,7 @@
         "direction": "",
         "position": {
           "x": 0,
-          "y": -957
+          "y": -936
         },
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
