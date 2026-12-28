@@ -26,7 +26,11 @@ export class EmpireSkill extends BaseType {
         // 阵营
         public readonly faction: Faction | unknown,
         // 需要成本
-        public readonly requiredCost: []
+        public readonly requiredCost: [],
+        // 画布水平坐标
+        public readonly x?: number,
+        // 画布垂直坐标
+        public readonly y?: number
     ) {
         super();
         this._entityType = EmpireSkill;
@@ -48,6 +52,8 @@ export class EmpireSkill extends BaseType {
             rawData.stage,
             rawData.faction,
             rawData.requiredCost,
+            rawData.x,
+            rawData.y,
         );
     }
 

@@ -23,97 +23,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelm"
-  },
-  "masterApothecaries": {
-    "id": "masterApothecaries",
-    "requisite": [
-      "improvedLaboratoryEquipment"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        150,
-        300,
-        450
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelm"
-  },
-  "telokPenjarahsFavor": {
-    "id": "telokPenjarahsFavor",
-    "requisite": [
-      "masterApothecaries"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        700,
-        2100,
-        3900
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelm"
-  },
-  "insideIntel": {
-    "id": "insideIntel",
-    "requisite": [
-      "improvedLaboratoryEquipment"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        400,
-        600,
-        800
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelm"
-  },
-  "betterOeals": {
-    "id": "betterOeals",
-    "requisite": [
-      "insideIntel"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        300,
-        500,
-        800
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelm"
-  },
-  "bloodiedOrders": {
-    "id": "bloodiedOrders",
-    "requisite": [
-      "betterOeals"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        300,
-        1000,
-        2000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelm"
+    "type": "theHelm",
+    "x": 89,
+    "y": -365
   },
   "improvedDistilleryEquipment": {
     "id": "improvedDistilleryEquipment",
@@ -131,7 +43,187 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelm"
+    "type": "theHelm",
+    "x": -92,
+    "y": -366
+  },
+  "manufactoryExpansion": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "root"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        1000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 399,
+    "y": -238
+  },
+  "manufactoryExpansion-clanOfFara-1": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "root"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        1000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 437,
+    "y": -1
+  },
+  "manufactoryExpansion-seaPeople-1": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "root"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        1000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 399,
+    "y": 234,
+    "attr": {
+      "index": 1
+    }
+  },
+  "empireAdministration-theHelmEmpire": {
+    "id": "empireAdministration",
+    "requisite": [
+      "root"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelmEmpire",
+    "x": 0,
+    "y": 364,
+    "attr": {
+      "index": 4
+    }
+  },
+  "manufactoryExpansion-dominionOfRempah": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "root"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        1000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -399,
+    "y": 235
+  },
+  "manufactoryExpansion-dutchMerchantCompany": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "root"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -437,
+    "y": -1,
+    "attr": {
+      "index": 1
+    }
+  },
+  "manufactoryExpansion-confederationOfUngwana": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "root"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        1000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -399,
+    "y": -237,
+    "attr": {
+      "index": 1
+    }
+  },
+  "masterApothecaries": {
+    "id": "masterApothecaries",
+    "requisite": [
+      "improvedLaboratoryEquipment"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        150,
+        300,
+        450
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelm",
+    "x": 200,
+    "y": -473
+  },
+  "insideIntel": {
+    "id": "insideIntel",
+    "requisite": [
+      "improvedLaboratoryEquipment"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        400,
+        600,
+        800
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelm",
+    "x": 91,
+    "y": -474
   },
   "masterDistillers": {
     "id": "masterDistillers",
@@ -149,43 +241,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelm"
-  },
-  "sainte-annesFavor": {
-    "id": "sainte-annesFavor",
-    "requisite": [
-      "masterDistillers"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        0,
-        0,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelm"
-  },
-  "rogueScavenger": {
-    "id": "rogueScavenger",
-    "requisite": [
-      "primeTargets"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        500,
-        1000,
-        1500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelm"
+    "type": "theHelm",
+    "x": -200,
+    "y": -474
   },
   "primeTargets": {
     "id": "primeTargets",
@@ -203,7 +261,455 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelm"
+    "type": "theHelm",
+    "x": -92,
+    "y": -474
+  },
+  "refinedMaterialProduction": {
+    "id": "refinedMaterialProduction",
+    "requisite": [
+      "manufactoryExpansion"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 436,
+    "y": -437
+  },
+  "advancedGinProcessing": {
+    "id": "advancedGinProcessing",
+    "requisite": [
+      "manufactoryExpansion"
+    ],
+    "stage": 2,
+    "requiredCost": {
+      "piecesOfEight": [
+        4000,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 546,
+    "y": -437
+  },
+  "improvedEquipment": {
+    "id": "improvedEquipment",
+    "requisite": [
+      "manufactoryExpansion"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        4000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 655,
+    "y": -438
+  },
+  "improvedEquipment-clanOfFara": {
+    "id": "improvedEquipment",
+    "requisite": [
+      "manufactoryExpansion-clanOfFara-1"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 654,
+    "y": -111
+  },
+  "advancedRumProcessing": {
+    "id": "advancedRumProcessing",
+    "requisite": [
+      "manufactoryExpansion-clanOfFara-1"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        4000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 654,
+    "y": -1
+  },
+  "refinedMaterialProduction-clanOfFara": {
+    "id": "refinedMaterialProduction",
+    "requisite": [
+      "manufactoryExpansion-clanOfFara-1"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 655,
+    "y": 107
+  },
+  "improvedEquipment-seaPeople": {
+    "id": "improvedEquipment",
+    "requisite": [
+      "manufactoryExpansion-seaPeople-1"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 654,
+    "y": 434
+  },
+  "advancedImperialJadeProcessing": {
+    "id": "advancedImperialJadeProcessing",
+    "requisite": [
+      "manufactoryExpansion-seaPeople-1"
+    ],
+    "stage": 2,
+    "requiredCost": {
+      "piecesOfEight": [
+        4000,
+        10000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 544,
+    "y": 434
+  },
+  "refinedMaterialProduction-seaPeople": {
+    "id": "refinedMaterialProduction",
+    "requisite": [
+      "manufactoryExpansion-seaPeople-1"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 436,
+    "y": 434
+  },
+  "coerciveGrowth": {
+    "id": "coerciveGrowth",
+    "requisite": [
+      "empireAdministration-theHelmEmpire"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelmEmpire",
+    "x": 108,
+    "y": 360
+  },
+  "savvyTraders": {
+    "id": "savvyTraders",
+    "requisite": [
+      "empireAdministration-theHelmEmpire"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        0,
+        0,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelmEmpire",
+    "x": -110,
+    "y": 362
+  },
+  "refinedMaterialProduction-dominionOfRempah": {
+    "id": "refinedMaterialProduction",
+    "requisite": [
+      "manufactoryExpansion-dominionOfRempah"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -437,
+    "y": 434
+  },
+  "advancedHeavenSmokeProcessing": {
+    "id": "advancedHeavenSmokeProcessing",
+    "requisite": [
+      "manufactoryExpansion-dominionOfRempah"
+    ],
+    "stage": 2,
+    "requiredCost": {
+      "piecesOfEight": [
+        4000,
+        8000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -546,
+    "y": 435
+  },
+  "improvedEquipment-dominionOfRempah": {
+    "id": "improvedEquipment",
+    "requisite": [
+      "manufactoryExpansion-dominionOfRempah"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -656,
+    "y": 435
+  },
+  "refinedMaterialProduction-dutchMerchantCompany": {
+    "id": "refinedMaterialProduction",
+    "requisite": [
+      "manufactoryExpansion-dutchMerchantCompany"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -656,
+    "y": -109
+  },
+  "advancedSnuffProcessing": {
+    "id": "advancedSnuffProcessing",
+    "requisite": [
+      "manufactoryExpansion-dutchMerchantCompany"
+    ],
+    "stage": 2,
+    "requiredCost": {
+      "piecesOfEight": [
+        4000,
+        10000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -656,
+    "y": -2
+  },
+  "improvedEquipment-dutchMerchantCompany": {
+    "id": "improvedEquipment",
+    "requisite": [
+      "manufactoryExpansion-dutchMerchantCompany"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -655,
+    "y": 107
+  },
+  "refinedMaterialProduction-confederationOfUngwana": {
+    "id": "refinedMaterialProduction",
+    "requisite": [
+      "manufactoryExpansion-confederationOfUngwana"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -437,
+    "y": -439
+  },
+  "advancedRumProcessing-confederationOfUngwana": {
+    "id": "advancedRumProcessing",
+    "requisite": [
+      "manufactoryExpansion-confederationOfUngwana"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        4000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -546,
+    "y": -437
+  },
+  "improvedEquipment-confederationOfUngwana": {
+    "id": "improvedEquipment",
+    "requisite": [
+      "manufactoryExpansion-confederationOfUngwana"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -655,
+    "y": -438
+  },
+  "telokPenjarahsFavor": {
+    "id": "telokPenjarahsFavor",
+    "requisite": [
+      "masterApothecaries"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        700,
+        2100,
+        3900
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelm",
+    "x": 199,
+    "y": -583
+  },
+  "betterOeals": {
+    "id": "betterOeals",
+    "requisite": [
+      "insideIntel"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        300,
+        500,
+        800
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelm",
+    "x": 90,
+    "y": -584
+  },
+  "sainte-annesFavor": {
+    "id": "sainte-annesFavor",
+    "requisite": [
+      "masterDistillers"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        0,
+        0,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelm",
+    "x": -202,
+    "y": -583
+  },
+  "rogueScavenger": {
+    "id": "rogueScavenger",
+    "requisite": [
+      "primeTargets"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        500,
+        1000,
+        1500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelm",
+    "x": 0,
+    "y": -472
   },
   "bulkOffers": {
     "id": "bulkOffers",
@@ -221,7 +727,437 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelm"
+    "type": "theHelm",
+    "x": -92,
+    "y": -584
+  },
+  "processBreakthrough-refined": {
+    "id": "processBreakthrough-refined",
+    "requisite": [
+      "refinedMaterialProduction"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2000,
+        0,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 328,
+    "y": -436
+  },
+  "processBreakthrough-specialized": {
+    "id": "processBreakthrough-specialized",
+    "requisite": [
+      "refinedMaterialProduction"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500,
+        0,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 436,
+    "y": -545
+  },
+  "manufactoryExpansion-compagnieRoyale-2": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "improvedEquipment"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 656,
+    "y": -547,
+    "attr": {
+      "index": 1
+    }
+  },
+  "manufactoryExpansion-clanOfFara-2": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "improvedEquipment-clanOfFara"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 765,
+    "y": -112,
+    "attr": {
+      "index": 1
+    }
+  },
+  "processBreakthrough-specialized-clanOfFara": {
+    "id": "processBreakthrough-specialized",
+    "requisite": [
+      "refinedMaterialProduction-clanOfFara"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500,
+        0,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 762,
+    "y": 108
+  },
+  "processBreakthrough-refined-clanOfFara": {
+    "id": "processBreakthrough-refined",
+    "requisite": [
+      "refinedMaterialProduction-clanOfFara"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2000,
+        0,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 654,
+    "y": 216
+  },
+  "manufactoryExpansion-seaPeople-2": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "improvedEquipment-seaPeople"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 656,
+    "y": 542,
+    "attr": {
+      "index": 1
+    }
+  },
+  "processBreakthrough-specialized-seaPeople": {
+    "id": "processBreakthrough-specialized",
+    "requisite": [
+      "refinedMaterialProduction-seaPeople"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500,
+        0,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 435,
+    "y": 544
+  },
+  "processBreakthrough-refined-seaPeople": {
+    "id": "processBreakthrough-refined",
+    "requisite": [
+      "refinedMaterialProduction-seaPeople"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2000,
+        0,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 326,
+    "y": 435
+  },
+  "empireAdministration-theHelmEmpire-2": {
+    "id": "empireAdministration",
+    "requisite": [
+      "coerciveGrowth"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelmEmpire",
+    "x": 109,
+    "y": 473,
+    "attr": {
+      "index": 5
+    }
+  },
+  "empireAdministration-theHelmEmpire-4": {
+    "id": "empireAdministration",
+    "requisite": [
+      "savvyTraders"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelmEmpire",
+    "x": -109,
+    "y": 473,
+    "attr": {
+      "index": 7
+    }
+  },
+  "processBreakthrough-refined-dominionOfRempah": {
+    "id": "processBreakthrough-refined",
+    "requisite": [
+      "refinedMaterialProduction-dominionOfRempah"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2000,
+        0,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -328,
+    "y": 435
+  },
+  "processBreakthrough-specialized-dominionOfRempah": {
+    "id": "processBreakthrough-specialized",
+    "requisite": [
+      "refinedMaterialProduction-dominionOfRempah"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500,
+        5000,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -438,
+    "y": 544
+  },
+  "manufactoryExpansion-dominionOfRempah-2": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "improvedEquipment-dominionOfRempah"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -654,
+    "y": 543,
+    "attr": {
+      "index": 1
+    }
+  },
+  "processBreakthrough-refined-dutchMerchantCompany": {
+    "id": "processBreakthrough-refined",
+    "requisite": [
+      "refinedMaterialProduction-dutchMerchantCompany"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2000,
+        4000,
+        8000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -655,
+    "y": -218
+  },
+  "processBreakthrough-specialized-dutchMerchantCompany": {
+    "id": "processBreakthrough-specialized",
+    "requisite": [
+      "refinedMaterialProduction-dutchMerchantCompany"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500,
+        5000,
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -764,
+    "y": -108
+  },
+  "manufactoryExpansion-dutchMerchantCompany-2": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "improvedEquipment-dutchMerchantCompany"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -763,
+    "y": 106,
+    "attr": {
+      "index": 1
+    }
+  },
+  "processBreakthrough-refined-confederationOfUngwana": {
+    "id": "processBreakthrough-refined",
+    "requisite": [
+      "refinedMaterialProduction-confederationOfUngwana"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2000,
+        4000,
+        8000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -347,
+    "y": -438
+  },
+  "processBreakthrough-specialized-confederationOfUngwana": {
+    "id": "processBreakthrough-specialized",
+    "requisite": [
+      "refinedMaterialProduction-confederationOfUngwana"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500,
+        5000,
+        10000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -438,
+    "y": -547
+  },
+  "manufactoryExpansion-confederationOfUngwana-2": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "improvedEquipment-confederationOfUngwana"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        2500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -654,
+    "y": -548,
+    "attr": {
+      "index": 1
+    }
+  },
+  "bloodiedOrders": {
+    "id": "bloodiedOrders",
+    "requisite": [
+      "betterOeals"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        300,
+        1000,
+        2000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelm",
+    "x": 92,
+    "y": -727
   },
   "ruthlessDeals": {
     "id": "ruthlessDeals",
@@ -238,7 +1174,283 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelm"
+    "type": "theHelm",
+    "x": -91,
+    "y": -727
+  },
+  "refinedSpecializedMaterialProductionRefined": {
+    "id": "refinedSpecializedMaterialProductionRefined",
+    "requisite": [
+      "processBreakthrough-specialized"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 437,
+    "y": -654
+  },
+  "empireAdministration-compagnieRoyale": {
+    "id": "empireAdministration",
+    "requisite": [
+      "manufactoryExpansion-compagnieRoyale-2"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 654,
+    "y": -655,
+    "attr": {
+      "index": 3
+    }
+  },
+  "empireAdministration-clanOfFara": {
+    "id": "empireAdministration",
+    "requisite": [
+      "manufactoryExpansion-clanOfFara-2"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 872,
+    "y": -110,
+    "attr": {
+      "index": 3
+    }
+  },
+  "refinedSpecializedMaterialProduction": {
+    "id": "refinedSpecializedMaterialProduction",
+    "requisite": [
+      "processBreakthrough-specialized-clanOfFara"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 873,
+    "y": 107
+  },
+  "empireAdministration-seaPeople": {
+    "id": "empireAdministration",
+    "requisite": [
+      "manufactoryExpansion-seaPeople-2"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 654,
+    "y": 654,
+    "attr": {
+      "index": 3
+    }
+  },
+  "refinedSpecializedMaterialProduction-seaPeople": {
+    "id": "refinedSpecializedMaterialProduction",
+    "requisite": [
+      "processBreakthrough-specialized-seaPeople"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 436,
+    "y": 653
+  },
+  "manufactoryFortification": {
+    "id": "manufactoryFortification",
+    "requisite": [
+      "empireAdministration-theHelmEmpire-2"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        3000,
+        6000,
+        12000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelmEmpire",
+    "x": 108,
+    "y": 582
+  },
+  "efficientShipping": {
+    "id": "efficientShipping",
+    "requisite": [
+      "empireAdministration-theHelmEmpire-4"
+    ],
+    "stage": 3,
+    "requiredCost": {
+      "piecesOfEight": [
+        3000,
+        7500,
+        10000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelmEmpire",
+    "x": -110,
+    "y": 581
+  },
+  "refinedSpecializedMaterialProduction-dominionOfRempah": {
+    "id": "refinedSpecializedMaterialProduction",
+    "requisite": [
+      "processBreakthrough-specialized-dominionOfRempah"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -437,
+    "y": 653
+  },
+  "empireAdministration-dominionOfRempah": {
+    "id": "empireAdministration",
+    "requisite": [
+      "manufactoryExpansion-dominionOfRempah-2"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -655,
+    "y": 654,
+    "attr": {
+      "index": 3
+    }
+  },
+  "refinedSpecializedMaterialProduction-dutchMerchantCompany": {
+    "id": "refinedSpecializedMaterialProduction",
+    "requisite": [
+      "processBreakthrough-specialized-dutchMerchantCompany"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -873,
+    "y": -109
+  },
+  "empireAdministration-dutchMerchantCompany": {
+    "id": "empireAdministration",
+    "requisite": [
+      "manufactoryExpansion-dutchMerchantCompany-2"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -874,
+    "y": 108,
+    "attr": {
+      "index": 3
+    }
+  },
+  "refinedSpecializedMaterialProduction-confederationOfUngwana": {
+    "id": "refinedSpecializedMaterialProduction",
+    "requisite": [
+      "processBreakthrough-specialized-confederationOfUngwana"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -437,
+    "y": -656
+  },
+  "empireAdministration-confederationOfUngwana": {
+    "id": "empireAdministration",
+    "requisite": [
+      "manufactoryExpansion-confederationOfUngwana-2"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        7000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -656,
+    "y": -655,
+    "attr": {
+      "index": 3
+    }
   },
   "gangButcher": {
     "id": "gangButcher",
@@ -258,91 +1470,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelm"
-  },
-  "manufactoryExpansion": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "root"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        1000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "refinedMaterialProduction": {
-    "id": "refinedMaterialProduction",
-    "requisite": [
-      "manufactoryExpansion"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "processBreakthrough-refined": {
-    "id": "processBreakthrough-refined",
-    "requisite": [
-      "refinedMaterialProduction"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2000,
-        0,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "processBreakthrough-specialized": {
-    "id": "processBreakthrough-specialized",
-    "requisite": [
-      "refinedMaterialProduction"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500,
-        0,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "refinedSpecializedMaterialProductionRefined": {
-    "id": "refinedSpecializedMaterialProductionRefined",
-    "requisite": [
-      "processBreakthrough-specialized"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
+    "type": "theHelm",
+    "x": -1,
+    "y": -728
   },
   "processBreakthrough-refinedSpecialized-compagnieRoyale": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -360,7 +1490,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
+    "type": "compagnieRoyale",
+    "x": 328,
+    "y": -654
   },
   "exoticMaterialProduction": {
     "id": "exoticMaterialProduction",
@@ -376,111 +1508,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "compagnieRoyaleDominance": {
-    "id": "compagnieRoyaleDominance",
-    "requisite": [
-      "exoticMaterialProduction"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        35000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "ascensionModuleProduction": {
-    "id": "ascensionModuleProduction",
-    "requisite": [
-      "compagnieRoyaleDominance",
-      "dependableLaborers"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        25000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "advancedGinProcessing": {
-    "id": "advancedGinProcessing",
-    "requisite": [
-      "manufactoryExpansion"
-    ],
-    "stage": 2,
-    "requiredCost": {
-      "piecesOfEight": [
-        4000,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "improvedEquipment": {
-    "id": "improvedEquipment",
-    "requisite": [
-      "manufactoryExpansion"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        4000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "manufactoryExpansion-compagnieRoyale-2": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "improvedEquipment"
-    ],
-    "attr": {
-      "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "empireAdministration-compagnieRoyale": {
-    "id": "empireAdministration",
-    "requisite": [
-      "manufactoryExpansion-compagnieRoyale-2"
-    ],
-    "attr": {
-      "index": 3
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
+    "type": "compagnieRoyale",
+    "x": 436,
+    "y": -763
   },
   "goldSkullGinProduction": {
     "id": "goldSkullGinProduction",
@@ -496,16 +1526,15 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
+    "type": "compagnieRoyale",
+    "x": 764,
+    "y": -654
   },
   "manufactoryExpansion-compagnieRoyale": {
     "id": "manufactoryExpansion",
     "requisite": [
       "empireAdministration-compagnieRoyale"
     ],
-    "attr": {
-      "index": 1
-    },
     "stage": 1,
     "requiredCost": {
       "piecesOfEight": [
@@ -515,93 +1544,12 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "dependableLaborers": {
-    "id": "dependableLaborers",
-    "requisite": [
-      "manufactoryExpansion-compagnieRoyale"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        12500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "compagnieRoyale"
-  },
-  "manufactoryExpansion-clanOfFara-1": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "root"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        1000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "improvedEquipment-clanOfFara": {
-    "id": "improvedEquipment",
-    "requisite": [
-      "manufactoryExpansion-clanOfFara-1"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "manufactoryExpansion-clanOfFara-2": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "improvedEquipment-clanOfFara"
-    ],
+    "type": "compagnieRoyale",
+    "x": 656,
+    "y": -766,
     "attr": {
       "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "empireAdministration-clanOfFara": {
-    "id": "empireAdministration",
-    "requisite": [
-      "manufactoryExpansion-clanOfFara-2"
-    ],
-    "attr": {
-      "index": 3
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
+    }
   },
   "goldSkullRumProduction": {
     "id": "goldSkullRumProduction",
@@ -617,16 +1565,15 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "clanOfFara"
+    "type": "clanOfFara",
+    "x": 873,
+    "y": -218
   },
   "manufactoryExpansion-clanOfFara-3": {
     "id": "manufactoryExpansion",
     "requisite": [
       "empireAdministration-clanOfFara"
     ],
-    "attr": {
-      "index": 1
-    },
     "stage": 1,
     "requiredCost": {
       "piecesOfEight": [
@@ -636,7 +1583,12 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "clanOfFara"
+    "type": "clanOfFara",
+    "x": 983,
+    "y": -111,
+    "attr": {
+      "index": 1
+    }
   },
   "upgradePartProduction": {
     "id": "upgradePartProduction",
@@ -653,126 +1605,10 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "clanOfFara"
+    "type": "clanOfFara",
+    "x": 982,
+    "y": 0
   },
-  "dependableLaborers-clanOfFara": {
-    "id": "dependableLaborers",
-    "requisite": [
-      "manufactoryExpansion-clanOfFara-3"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        12500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "ascensionModuleProduction-clanOfFara": {
-    "id": "ascensionModuleProduction",
-    "requisite": [
-      "dependableLaborers-clanOfFara",
-      "clanOfFaraDominance"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        25000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "advancedRumProcessing": {
-    "id": "advancedRumProcessing",
-    "requisite": [
-      "manufactoryExpansion-clanOfFara-1"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        4000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "refinedMaterialProduction-clanOfFara": {
-    "id": "refinedMaterialProduction",
-    "requisite": [
-      "manufactoryExpansion-clanOfFara-1"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "processBreakthrough-specialized-clanOfFara": {
-    "id": "processBreakthrough-specialized",
-    "requisite": [
-      "refinedMaterialProduction-clanOfFara"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500,
-        0,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "processBreakthrough-refined-clanOfFara": {
-    "id": "processBreakthrough-refined",
-    "requisite": [
-      "refinedMaterialProduction-clanOfFara"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2000,
-        0,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "refinedSpecializedMaterialProduction": {
-    "id": "refinedSpecializedMaterialProduction",
-    "requisite": [
-      "processBreakthrough-specialized-clanOfFara"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-
   "exoticMaterialProduction-clanOfFara": {
     "id": "exoticMaterialProduction",
     "requisite": [
@@ -787,23 +1623,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "clanOfFaraDominance": {
-    "id": "clanOfFaraDominance",
-    "requisite": [
-      "exoticMaterialProduction-clanOfFara"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        35000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "clanOfFara"
+    "type": "clanOfFara",
+    "x": 981,
+    "y": 108
   },
   "processBreakthrough-refinedSpecialized-clanOfFara": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -821,80 +1643,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "clanOfFara"
-  },
-  "manufactoryExpansion-seaPeople-1": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "root"
-    ],
-    "attr": {
-      "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        1000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "improvedEquipment-seaPeople": {
-    "id": "improvedEquipment",
-    "requisite": [
-      "manufactoryExpansion-seaPeople-1"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "manufactoryExpansion-seaPeople-2": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "improvedEquipment-seaPeople"
-    ],
-    "attr": {
-      "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "empireAdministration-seaPeople": {
-    "id": "empireAdministration",
-    "requisite": [
-      "manufactoryExpansion-seaPeople-2"
-    ],
-    "attr": {
-      "index": 3
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
+    "type": "clanOfFara",
+    "x": 872,
+    "y": 216
   },
   "carvedImperialJadeProduction": {
     "id": "carvedImperialJadeProduction",
@@ -910,127 +1661,30 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "seaPeople"
+    "type": "seaPeople",
+    "x": 764,
+    "y": 654
   },
   "manufactoryExpansion-seaPeople": {
     "id": "manufactoryExpansion",
     "requisite": [
       "empireAdministration-seaPeople"
     ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        10000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 655,
+    "y": 761,
     "attr": {
       "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        10000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "dependableLaborers-seaPeople": {
-    "id": "dependableLaborers",
-    "requisite": [
-      "manufactoryExpansion-seaPeople"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        12500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "advancedImperialJadeProcessing": {
-    "id": "advancedImperialJadeProcessing",
-    "requisite": [
-      "manufactoryExpansion-seaPeople-1"
-    ],
-    "stage": 2,
-    "requiredCost": {
-      "piecesOfEight": [
-        4000,
-        10000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "refinedMaterialProduction-seaPeople": {
-    "id": "refinedMaterialProduction",
-    "requisite": [
-      "manufactoryExpansion-seaPeople-1"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "processBreakthrough-specialized-seaPeople": {
-    "id": "processBreakthrough-specialized",
-    "requisite": [
-      "refinedMaterialProduction-seaPeople"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500,
-        0,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "processBreakthrough-refined-seaPeople": {
-    "id": "processBreakthrough-refined",
-    "requisite": [
-      "refinedMaterialProduction-seaPeople"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2000,
-        0,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "refinedSpecializedMaterialProduction-seaPeople": {
-    "id": "refinedSpecializedMaterialProduction",
-    "requisite": [
-      "processBreakthrough-specialized-seaPeople"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
+    }
   },
   "upgradePartProduction-seaPeople": {
     "id": "upgradePartProduction",
@@ -1047,7 +1701,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "seaPeople"
+    "type": "seaPeople",
+    "x": 545,
+    "y": 763
   },
   "processBreakthrough-refinedSpecialized": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -1065,7 +1721,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "seaPeople"
+    "type": "seaPeople",
+    "x": 326,
+    "y": 652
   },
   "exoticMaterialProduction-seaPeople": {
     "id": "exoticMaterialProduction",
@@ -1081,95 +1739,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "seaPeopleDominance": {
-    "id": "seaPeopleDominance",
-    "requisite": [
-      "exoticMaterialProduction-seaPeople"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        35000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "seaPeople"
-  },
-  "empireAdministration-theHelmEmpire": {
-    "id": "empireAdministration",
-    "requisite": [
-      "root"
-    ],
-    "attr": {
-      "index": 4
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
-  },
-  "coerciveGrowth": {
-    "id": "coerciveGrowth",
-    "requisite": [
-      "empireAdministration-theHelmEmpire"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
-  },
-  "empireAdministration-theHelmEmpire-2": {
-    "id": "empireAdministration",
-    "requisite": [
-      "coerciveGrowth"
-    ],
-    "attr": {
-      "index": 5
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
-  },
-  "manufactoryFortification": {
-    "id": "manufactoryFortification",
-    "requisite": [
-      "empireAdministration-theHelmEmpire-2"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        3000,
-        6000,
-        12000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
+    "type": "seaPeople",
+    "x": 435,
+    "y": 763
   },
   "territorialDominance": {
     "id": "territorialDominance",
@@ -1185,81 +1757,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
-  },
-  "empireAdministration-theHelmEmpire-3": {
-    "id": "empireAdministration",
-    "requisite": [
-      "territorialDominance"
-    ],
-    "attr": {
-      "index": 8
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        10000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
-  },
-  "savvyTraders": {
-    "id": "savvyTraders",
-    "requisite": [
-      "empireAdministration-theHelmEmpire"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        0,
-        0,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
-  },
-  "empireAdministration-theHelmEmpire-4": {
-    "id": "empireAdministration",
-    "requisite": [
-      "savvyTraders"
-    ],
-    "attr": {
-      "index": 7
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
-  },
-  "efficientShipping": {
-    "id": "efficientShipping",
-    "requisite": [
-      "empireAdministration-theHelmEmpire-4"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        3000,
-        7500,
-        10000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
+    "type": "theHelmEmpire",
+    "x": 109,
+    "y": 691
   },
   "empireAdministration-theHelmEmpire-5": {
     "id": "empireAdministration",
@@ -1267,9 +1767,6 @@
       "efficientShipping",
       "manufactoryFortification"
     ],
-    "attr": {
-      "index": 8
-    },
     "stage": 1,
     "requiredCost": {
       "piecesOfEight": [
@@ -1279,7 +1776,12 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
+    "type": "theHelmEmpire",
+    "x": 0,
+    "y": 582,
+    "attr": {
+      "index": 8
+    }
   },
   "tradeDominance": {
     "id": "tradeDominance",
@@ -1295,115 +1797,14 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
-  },
-  "empireAdministration-theHelmEmpire-6": {
-    "id": "empireAdministration",
-    "requisite": [
-      "tradeDominance"
-    ],
-    "attr": {
-      "index": 9
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "theHelmEmpire"
-  },
-  "manufactoryExpansion-dominionOfRempah": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "root"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        1000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "refinedMaterialProduction-dominionOfRempah": {
-    "id": "refinedMaterialProduction",
-    "requisite": [
-      "manufactoryExpansion-dominionOfRempah"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "processBreakthrough-refined-dominionOfRempah": {
-    "id": "processBreakthrough-refined",
-    "requisite": [
-      "refinedMaterialProduction-dominionOfRempah"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2000,
-        0,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "processBreakthrough-specialized-dominionOfRempah": {
-    "id": "processBreakthrough-specialized",
-    "requisite": [
-      "refinedMaterialProduction-dominionOfRempah"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500,
-        5000,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "refinedSpecializedMaterialProduction-dominionOfRempah": {
-    "id": "refinedSpecializedMaterialProduction",
-    "requisite": [
-      "processBreakthrough-specialized-dominionOfRempah"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
+    "type": "theHelmEmpire",
+    "x": -109,
+    "y": 690
   },
   "processBreakthrough-refinedSpecialized-dominionOfRempah": {
     "id": "processBreakthrough-refinedSpecialized",
     "requisite": [
-      "processBreakthrough-specialized-dominionOfRempah"
+      "refinedSpecializedMaterialProduction-dominionOfRempah"
     ],
     "stage": 3,
     "requiredCost": {
@@ -1416,7 +1817,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
+    "type": "dominionOfRempah",
+    "x": -328,
+    "y": 653
   },
   "exoticMaterialProduction-dominionOfRempah": {
     "id": "exoticMaterialProduction",
@@ -1432,111 +1835,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "dominionOfRempahDominance": {
-    "id": "dominionOfRempahDominance",
-    "requisite": [
-      "exoticMaterialProduction-dominionOfRempah"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "ascensionModuleProduction-dominionOfRempah": {
-    "id": "ascensionModuleProduction",
-    "requisite": [
-      "dominionOfRempahDominance",
-      "dependableLaborers-dominionOfRempah"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        25000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "advancedHeavenSmokeProcessing": {
-    "id": "advancedHeavenSmokeProcessing",
-    "requisite": [
-      "manufactoryExpansion-dominionOfRempah"
-    ],
-    "stage": 2,
-    "requiredCost": {
-      "piecesOfEight": [
-        4000,
-        8000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "improvedEquipment-dominionOfRempah": {
-    "id": "improvedEquipment",
-    "requisite": [
-      "manufactoryExpansion-dominionOfRempah"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "manufactoryExpansion-dominionOfRempah-2": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "improvedEquipment-dominionOfRempah"
-    ],
-    "attr": {
-      "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "empireAdministration-dominionOfRempah": {
-    "id": "empireAdministration",
-    "requisite": [
-      "manufactoryExpansion-dominionOfRempah-2"
-    ],
-    "attr": {
-      "index": 3
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
+    "type": "dominionOfRempah",
+    "x": -438,
+    "y": 763
   },
   "upgradePartProduction-dominionOfRempah": {
     "id": "upgradePartProduction",
@@ -1553,16 +1854,15 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
+    "type": "dominionOfRempah",
+    "x": -546,
+    "y": 763
   },
   "manufactoryExpansion-dominionOfRempah-3": {
     "id": "manufactoryExpansion",
     "requisite": [
       "empireAdministration-dominionOfRempah"
     ],
-    "attr": {
-      "index": 1
-    },
     "stage": 1,
     "requiredCost": {
       "piecesOfEight": [
@@ -1572,7 +1872,12 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
+    "type": "dominionOfRempah",
+    "x": -654,
+    "y": 760,
+    "attr": {
+      "index": 1
+    }
   },
   "blackFlowerHeavenSmokeProduction": {
     "id": "blackFlowerHeavenSmokeProduction",
@@ -1588,110 +1893,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "dependableLaborers-dominionOfRempah": {
-    "id": "dependableLaborers",
-    "requisite": [
-      "manufactoryExpansion-dominionOfRempah-3"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        35000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dominionOfRempah"
-  },
-  "manufactoryExpansion-dutchMerchantCompany": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "root"
-    ],
-    "attr": {
-      "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "refinedMaterialProduction-dutchMerchantCompany": {
-    "id": "refinedMaterialProduction",
-    "requisite": [
-      "manufactoryExpansion-dutchMerchantCompany"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "processBreakthrough-refined-dutchMerchantCompany": {
-    "id": "processBreakthrough-refined",
-    "requisite": [
-      "refinedMaterialProduction-dutchMerchantCompany"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2000,
-        4000,
-        8000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "processBreakthrough-specialized-dutchMerchantCompany": {
-    "id": "processBreakthrough-specialized",
-    "requisite": [
-      "refinedMaterialProduction-dutchMerchantCompany"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500,
-        5000,
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "refinedSpecializedMaterialProduction-dutchMerchantCompany": {
-    "id": "refinedSpecializedMaterialProduction",
-    "requisite": [
-      "processBreakthrough-specialized-dutchMerchantCompany"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        0
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
+    "type": "dominionOfRempah",
+    "x": -764,
+    "y": 655
   },
   "processBreakthrough-refinedSpecialized-dutchMerchantCompany": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -1709,7 +1913,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
+    "type": "dutchMerchantCompany",
+    "x": -874,
+    "y": -218
   },
   "exoticMaterialProduction-dutchMerchantCompany": {
     "id": "exoticMaterialProduction",
@@ -1725,110 +1931,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "dutchMerchantCompanyDominance": {
-    "id": "dutchMerchantCompanyDominance",
-    "requisite": [
-      "exoticMaterialProduction-dutchMerchantCompany"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        35000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "ascensionModuleProduction-dutchMerchantCompany": {
-    "id": "ascensionModuleProduction",
-    "requisite": [
-      "dutchMerchantCompanyDominance"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        25000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "advancedSnuffProcessing": {
-    "id": "advancedSnuffProcessing",
-    "requisite": [
-      "manufactoryExpansion-dutchMerchantCompany"
-    ],
-    "stage": 2,
-    "requiredCost": {
-      "piecesOfEight": [
-        4000,
-        10000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "improvedEquipment-dutchMerchantCompany": {
-    "id": "improvedEquipment",
-    "requisite": [
-      "manufactoryExpansion-dutchMerchantCompany"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "manufactoryExpansion-dutchMerchantCompany-2": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "improvedEquipment-dutchMerchantCompany"
-    ],
-    "attr": {
-      "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "empireAdministration-dutchMerchantCompany": {
-    "id": "empireAdministration",
-    "requisite": [
-      "manufactoryExpansion-dutchMerchantCompany-2"
-    ],
-    "attr": {
-      "index": 3
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
+    "type": "dutchMerchantCompany",
+    "x": -982,
+    "y": -108
   },
   "silverSnuffProduction": {
     "id": "silverSnuffProduction",
@@ -1844,16 +1949,15 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
+    "type": "dutchMerchantCompany",
+    "x": -874,
+    "y": 217
   },
   "manufactoryExpansion-dutchMerchantCompany-3": {
     "id": "manufactoryExpansion",
     "requisite": [
       "empireAdministration-dutchMerchantCompany"
     ],
-    "attr": {
-      "index": 1
-    },
     "stage": 1,
     "requiredCost": {
       "piecesOfEight": [
@@ -1863,111 +1967,12 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "dependableLaborers-dutchMerchantCompany": {
-    "id": "dependableLaborers",
-    "requisite": [
-      "manufactoryExpansion-dutchMerchantCompany-3",
-      "ascensionModuleProduction-dutchMerchantCompany"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        12500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "dutchMerchantCompany"
-  },
-  "manufactoryExpansion-confederationOfUngwana": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "root"
-    ],
+    "type": "dutchMerchantCompany",
+    "x": -980,
+    "y": 107,
     "attr": {
       "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        1000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
-  },
-  "refinedMaterialProduction-confederationOfUngwana": {
-    "id": "refinedMaterialProduction",
-    "requisite": [
-      "manufactoryExpansion-confederationOfUngwana"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
-  },
-  "processBreakthrough-refined-confederationOfUngwana": {
-    "id": "processBreakthrough-refined",
-    "requisite": [
-      "refinedMaterialProduction-confederationOfUngwana"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2000,
-        4000,
-        8000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
-  },
-  "processBreakthrough-specialized-confederationOfUngwana": {
-    "id": "processBreakthrough-specialized",
-    "requisite": [
-      "refinedMaterialProduction-confederationOfUngwana"
-    ],
-    "stage": 3,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500,
-        5000,
-        10000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
-  },
-  "refinedSpecializedMaterialProduction-confederationOfUngwana": {
-    "id": "refinedSpecializedMaterialProduction",
-    "requisite": [
-      "processBreakthrough-specialized-confederationOfUngwana"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
+    }
   },
   "processBreakthrough-refinedSpecialized-confederationOfUngwana": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -1985,7 +1990,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
+    "type": "confederationOfUngwana",
+    "x": -347,
+    "y": -657
   },
   "exoticMaterialProduction-confederationOfUngwana": {
     "id": "exoticMaterialProduction",
@@ -2001,7 +2008,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
+    "type": "confederationOfUngwana",
+    "x": -438,
+    "y": -764
   },
   "upgradePartProduction-confederationOfUngwana": {
     "id": "upgradePartProduction",
@@ -2018,7 +2027,253 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
+    "type": "confederationOfUngwana",
+    "x": -547,
+    "y": -710
+  },
+  "manufactoryExpansion-confederationOfUngwana-3": {
+    "id": "manufactoryExpansion",
+    "requisite": [
+      "empireAdministration-confederationOfUngwana"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        10000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "confederationOfUngwana",
+    "x": -651,
+    "y": -764,
+    "attr": {
+      "index": 1
+    }
+  },
+  "compagnieRoyaleDominance": {
+    "id": "compagnieRoyaleDominance",
+    "requisite": [
+      "exoticMaterialProduction"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        35000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 435,
+    "y": -872
+  },
+  "dependableLaborers": {
+    "id": "dependableLaborers",
+    "requisite": [
+      "manufactoryExpansion-compagnieRoyale"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        12500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 654,
+    "y": -874
+  },
+  "dependableLaborers-clanOfFara": {
+    "id": "dependableLaborers",
+    "requisite": [
+      "manufactoryExpansion-clanOfFara-3"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        12500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 1091,
+    "y": -109
+  },
+  "clanOfFaraDominance": {
+    "id": "clanOfFaraDominance",
+    "requisite": [
+      "exoticMaterialProduction-clanOfFara"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        35000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 1090,
+    "y": 108
+  },
+  "dependableLaborers-seaPeople": {
+    "id": "dependableLaborers",
+    "requisite": [
+      "manufactoryExpansion-seaPeople"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        12500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 654,
+    "y": 870
+  },
+  "seaPeopleDominance": {
+    "id": "seaPeopleDominance",
+    "requisite": [
+      "exoticMaterialProduction-seaPeople"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        35000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "seaPeople",
+    "x": 436,
+    "y": 870
+  },
+  "empireAdministration-theHelmEmpire-3": {
+    "id": "empireAdministration",
+    "requisite": [
+      "territorialDominance"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        10000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelmEmpire",
+    "x": 108,
+    "y": 799,
+    "attr": {
+      "index": 8
+    }
+  },
+  "empireAdministration-theHelmEmpire-6": {
+    "id": "empireAdministration",
+    "requisite": [
+      "tradeDominance"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "theHelmEmpire",
+    "x": -110,
+    "y": 799,
+    "attr": {
+      "index": 9
+    }
+  },
+  "dominionOfRempahDominance": {
+    "id": "dominionOfRempahDominance",
+    "requisite": [
+      "exoticMaterialProduction-dominionOfRempah"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        0
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -438,
+    "y": 871
+  },
+  "dependableLaborers-dominionOfRempah": {
+    "id": "dependableLaborers",
+    "requisite": [
+      "manufactoryExpansion-dominionOfRempah-3"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        35000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -656,
+    "y": 870
+  },
+  "dutchMerchantCompanyDominance": {
+    "id": "dutchMerchantCompanyDominance",
+    "requisite": [
+      "exoticMaterialProduction-dutchMerchantCompany"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        35000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -1092,
+    "y": -108
+  },
+  "dependableLaborers-dutchMerchantCompany": {
+    "id": "dependableLaborers",
+    "requisite": [
+      "manufactoryExpansion-dutchMerchantCompany-3",
+      "ascensionModuleProduction-dutchMerchantCompany"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        12500
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -1092,
+    "y": 108
   },
   "confederationOfUngwanaDominance": {
     "id": "confederationOfUngwanaDominance",
@@ -2034,96 +2289,9 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
-  },
-  "advancedRumProcessing-confederationOfUngwana": {
-    "id": "advancedRumProcessing",
-    "requisite": [
-      "manufactoryExpansion-confederationOfUngwana"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        4000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
-  },
-  "improvedEquipment-confederationOfUngwana": {
-    "id": "improvedEquipment",
-    "requisite": [
-      "manufactoryExpansion-confederationOfUngwana"
-    ],
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
-  },
-  "manufactoryExpansion-confederationOfUngwana-2": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "improvedEquipment-confederationOfUngwana"
-    ],
-    "attr": {
-      "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        2500
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
-  },
-  "empireAdministration-confederationOfUngwana": {
-    "id": "empireAdministration",
-    "requisite": [
-      "manufactoryExpansion-confederationOfUngwana-2"
-    ],
-    "attr": {
-      "index": 3
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        7000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
-  },
-  "manufactoryExpansion-confederationOfUngwana-3": {
-    "id": "manufactoryExpansion",
-    "requisite": [
-      "empireAdministration-confederationOfUngwana"
-    ],
-    "attr": {
-      "index": 1
-    },
-    "stage": 1,
-    "requiredCost": {
-      "piecesOfEight": [
-        10000
-      ]
-    },
-    "dateAdded": "2025-09-10",
-    "lastUpdated": "2025-09-10",
-    "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
+    "type": "confederationOfUngwana",
+    "x": -437,
+    "y": -873
   },
   "dependableLaborers-confederationOfUngwana": {
     "id": "dependableLaborers",
@@ -2139,6 +2307,83 @@
     "dateAdded": "2025-09-10",
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
-    "type": "confederationOfUngwana"
+    "type": "confederationOfUngwana",
+    "x": -656,
+    "y": -874
+  },
+  "ascensionModuleProduction": {
+    "id": "ascensionModuleProduction",
+    "requisite": [
+      "compagnieRoyaleDominance",
+      "dependableLaborers"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        25000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "compagnieRoyale",
+    "x": 545,
+    "y": -982
+  },
+  "ascensionModuleProduction-clanOfFara": {
+    "id": "ascensionModuleProduction",
+    "requisite": [
+      "dependableLaborers-clanOfFara",
+      "clanOfFaraDominance"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        25000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "clanOfFara",
+    "x": 1198,
+    "y": 0
+  },
+  "ascensionModuleProduction-dominionOfRempah": {
+    "id": "ascensionModuleProduction",
+    "requisite": [
+      "dominionOfRempahDominance",
+      "dependableLaborers-dominionOfRempah"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        25000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dominionOfRempah",
+    "x": -546,
+    "y": 982
+  },
+  "ascensionModuleProduction-dutchMerchantCompany": {
+    "id": "ascensionModuleProduction",
+    "requisite": [
+      "dutchMerchantCompanyDominance"
+    ],
+    "stage": 1,
+    "requiredCost": {
+      "piecesOfEight": [
+        25000
+      ]
+    },
+    "dateAdded": "2025-09-10",
+    "lastUpdated": "2025-09-10",
+    "season": "ascentIntoChaos",
+    "type": "dutchMerchantCompany",
+    "x": -1201,
+    "y": 0
   }
 }
