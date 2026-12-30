@@ -24,8 +24,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": 89,
-    "y": -365
+    "x": 130,
+    "y": -390
   },
   "improvedDistilleryEquipment": {
     "id": "improvedDistilleryEquipment",
@@ -44,8 +44,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": -92,
-    "y": -366
+    "x": -130,
+    "y": -390
   },
   "manufactoryExpansion": {
     "id": "manufactoryExpansion",
@@ -62,8 +62,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 399,
-    "y": -238
+    "x": 650,
+    "y": -390
   },
   "manufactoryExpansion-clanOfFara-1": {
     "id": "manufactoryExpansion",
@@ -80,8 +80,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 437,
-    "y": -1
+    "x": 520,
+    "y": 0
   },
   "manufactoryExpansion-seaPeople-1": {
     "id": "manufactoryExpansion",
@@ -98,8 +98,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 399,
-    "y": 234,
+    "x": 650,
+    "y": 390,
     "attr": {
       "index": 1
     }
@@ -120,7 +120,7 @@
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
     "x": 0,
-    "y": 364,
+    "y": 390,
     "attr": {
       "index": 4
     }
@@ -140,8 +140,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -399,
-    "y": 235
+    "x": -650,
+    "y": 390
   },
   "manufactoryExpansion-dutchMerchantCompany": {
     "id": "manufactoryExpansion",
@@ -158,8 +158,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -437,
-    "y": -1,
+    "x": -520,
+    "y": 0,
     "attr": {
       "index": 1
     }
@@ -179,8 +179,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -399,
-    "y": -237,
+    "x": -650,
+    "y": -390,
     "attr": {
       "index": 1
     }
@@ -202,8 +202,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": 200,
-    "y": -473
+    "x": 260,
+    "y": -520
   },
   "insideIntel": {
     "id": "insideIntel",
@@ -222,8 +222,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": 91,
-    "y": -474
+    "x": 130,
+    "y": -520
   },
   "masterDistillers": {
     "id": "masterDistillers",
@@ -242,8 +242,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": -200,
-    "y": -474
+    "x": -260,
+    "y": -520
   },
   "primeTargets": {
     "id": "primeTargets",
@@ -262,8 +262,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": -92,
-    "y": -474
+    "x": -130,
+    "y": -520
   },
   "refinedMaterialProduction": {
     "id": "refinedMaterialProduction",
@@ -280,8 +280,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 436,
-    "y": -437
+    "x": 520,
+    "y": -520
   },
   "advancedGinProcessing": {
     "id": "advancedGinProcessing",
@@ -299,8 +299,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 546,
-    "y": -437
+    "x": 650,
+    "y": -520
   },
   "improvedEquipment": {
     "id": "improvedEquipment",
@@ -317,8 +317,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 655,
-    "y": -438
+    "x": 780,
+    "y": -520
   },
   "improvedEquipment-clanOfFara": {
     "id": "improvedEquipment",
@@ -335,8 +335,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 654,
-    "y": -111
+    "x": 780,
+    "y": -130
   },
   "advancedRumProcessing": {
     "id": "advancedRumProcessing",
@@ -353,8 +353,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 654,
-    "y": -1
+    "x": 780,
+    "y": 0
   },
   "refinedMaterialProduction-clanOfFara": {
     "id": "refinedMaterialProduction",
@@ -371,8 +371,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 655,
-    "y": 107
+    "x": 780,
+    "y": 130
   },
   "improvedEquipment-seaPeople": {
     "id": "improvedEquipment",
@@ -389,8 +389,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 654,
-    "y": 434
+    "x": 780,
+    "y": 520
   },
   "advancedImperialJadeProcessing": {
     "id": "advancedImperialJadeProcessing",
@@ -408,8 +408,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 544,
-    "y": 434
+    "x": 650,
+    "y": 520
   },
   "refinedMaterialProduction-seaPeople": {
     "id": "refinedMaterialProduction",
@@ -426,8 +426,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 436,
-    "y": 434
+    "x": 520,
+    "y": 520
   },
   "coerciveGrowth": {
     "id": "coerciveGrowth",
@@ -444,8 +444,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": 108,
-    "y": 360
+    "x": 130,
+    "y": 390
   },
   "savvyTraders": {
     "id": "savvyTraders",
@@ -464,8 +464,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": -110,
-    "y": 362
+    "x": -130,
+    "y": 390
   },
   "refinedMaterialProduction-dominionOfRempah": {
     "id": "refinedMaterialProduction",
@@ -482,8 +482,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -437,
-    "y": 434
+    "x": -520,
+    "y": 520
   },
   "advancedHeavenSmokeProcessing": {
     "id": "advancedHeavenSmokeProcessing",
@@ -501,8 +501,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -546,
-    "y": 435
+    "x": -650,
+    "y": 520
   },
   "improvedEquipment-dominionOfRempah": {
     "id": "improvedEquipment",
@@ -519,8 +519,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -656,
-    "y": 435
+    "x": -780,
+    "y": 520
   },
   "refinedMaterialProduction-dutchMerchantCompany": {
     "id": "refinedMaterialProduction",
@@ -537,8 +537,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -656,
-    "y": -109
+    "x": -780,
+    "y": -130
   },
   "advancedSnuffProcessing": {
     "id": "advancedSnuffProcessing",
@@ -556,8 +556,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -656,
-    "y": -2
+    "x": -780,
+    "y": 0
   },
   "improvedEquipment-dutchMerchantCompany": {
     "id": "improvedEquipment",
@@ -574,8 +574,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -655,
-    "y": 107
+    "x": -780,
+    "y": 130
   },
   "refinedMaterialProduction-confederationOfUngwana": {
     "id": "refinedMaterialProduction",
@@ -592,8 +592,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -437,
-    "y": -439
+    "x": -520,
+    "y": -520
   },
   "advancedRumProcessing-confederationOfUngwana": {
     "id": "advancedRumProcessing",
@@ -610,8 +610,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -546,
-    "y": -437
+    "x": -650,
+    "y": -520
   },
   "improvedEquipment-confederationOfUngwana": {
     "id": "improvedEquipment",
@@ -628,8 +628,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -655,
-    "y": -438
+    "x": -780,
+    "y": -520
   },
   "telokPenjarahsFavor": {
     "id": "telokPenjarahsFavor",
@@ -648,8 +648,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": 199,
-    "y": -583
+    "x": 260,
+    "y": -650
   },
   "betterOeals": {
     "id": "betterOeals",
@@ -668,8 +668,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": 90,
-    "y": -584
+    "x": 130,
+    "y": -650
   },
   "sainte-annesFavor": {
     "id": "sainte-annesFavor",
@@ -688,8 +688,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": -202,
-    "y": -583
+    "x": -260,
+    "y": -650
   },
   "rogueScavenger": {
     "id": "rogueScavenger",
@@ -709,7 +709,7 @@
     "season": "ascentIntoChaos",
     "type": "theHelm",
     "x": 0,
-    "y": -472
+    "y": -650
   },
   "bulkOffers": {
     "id": "bulkOffers",
@@ -728,8 +728,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": -92,
-    "y": -584
+    "x": -130,
+    "y": -650
   },
   "processBreakthrough-refined": {
     "id": "processBreakthrough-refined",
@@ -748,8 +748,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 328,
-    "y": -436
+    "x": 390,
+    "y": -520
   },
   "processBreakthrough-specialized": {
     "id": "processBreakthrough-specialized",
@@ -768,8 +768,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 436,
-    "y": -545
+    "x": 520,
+    "y": -650
   },
   "manufactoryExpansion-compagnieRoyale-2": {
     "id": "manufactoryExpansion",
@@ -786,8 +786,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 656,
-    "y": -547,
+    "x": 780,
+    "y": -650,
     "attr": {
       "index": 1
     }
@@ -807,8 +807,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 765,
-    "y": -112,
+    "x": 910,
+    "y": -130,
     "attr": {
       "index": 1
     }
@@ -830,8 +830,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 762,
-    "y": 108
+    "x": 910,
+    "y": 130
   },
   "processBreakthrough-refined-clanOfFara": {
     "id": "processBreakthrough-refined",
@@ -850,8 +850,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 654,
-    "y": 216
+    "x": 780,
+    "y": 260
   },
   "manufactoryExpansion-seaPeople-2": {
     "id": "manufactoryExpansion",
@@ -868,8 +868,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 656,
-    "y": 542,
+    "x": 780,
+    "y": 650,
     "attr": {
       "index": 1
     }
@@ -891,8 +891,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 435,
-    "y": 544
+    "x": 520,
+    "y": 650
   },
   "processBreakthrough-refined-seaPeople": {
     "id": "processBreakthrough-refined",
@@ -911,8 +911,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 326,
-    "y": 435
+    "x": 390,
+    "y": 520
   },
   "empireAdministration-theHelmEmpire-2": {
     "id": "empireAdministration",
@@ -929,8 +929,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": 109,
-    "y": 473,
+    "x": 130,
+    "y": 520,
     "attr": {
       "index": 5
     }
@@ -950,8 +950,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": -109,
-    "y": 473,
+    "x": -130,
+    "y": 520,
     "attr": {
       "index": 7
     }
@@ -973,8 +973,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -328,
-    "y": 435
+    "x": -390,
+    "y": 520
   },
   "processBreakthrough-specialized-dominionOfRempah": {
     "id": "processBreakthrough-specialized",
@@ -993,8 +993,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -438,
-    "y": 544
+    "x": -520,
+    "y": 650
   },
   "manufactoryExpansion-dominionOfRempah-2": {
     "id": "manufactoryExpansion",
@@ -1011,8 +1011,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -654,
-    "y": 543,
+    "x": -780,
+    "y": 650,
     "attr": {
       "index": 1
     }
@@ -1034,8 +1034,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -655,
-    "y": -218
+    "x": -780,
+    "y": -260
   },
   "processBreakthrough-specialized-dutchMerchantCompany": {
     "id": "processBreakthrough-specialized",
@@ -1054,8 +1054,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -764,
-    "y": -108
+    "x": -910,
+    "y": -130
   },
   "manufactoryExpansion-dutchMerchantCompany-2": {
     "id": "manufactoryExpansion",
@@ -1072,8 +1072,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -763,
-    "y": 106,
+    "x": -910,
+    "y": 130,
     "attr": {
       "index": 1
     }
@@ -1095,8 +1095,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -347,
-    "y": -438
+    "x": -390,
+    "y": -520
   },
   "processBreakthrough-specialized-confederationOfUngwana": {
     "id": "processBreakthrough-specialized",
@@ -1115,8 +1115,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -438,
-    "y": -547
+    "x": -520,
+    "y": -650
   },
   "manufactoryExpansion-confederationOfUngwana-2": {
     "id": "manufactoryExpansion",
@@ -1133,8 +1133,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -654,
-    "y": -548,
+    "x": -780,
+    "y": -650,
     "attr": {
       "index": 1
     }
@@ -1156,8 +1156,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": 92,
-    "y": -727
+    "x": 130,
+    "y": -780
   },
   "ruthlessDeals": {
     "id": "ruthlessDeals",
@@ -1175,8 +1175,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": -91,
-    "y": -727
+    "x": -130,
+    "y": -780
   },
   "refinedSpecializedMaterialProductionRefined": {
     "id": "refinedSpecializedMaterialProductionRefined",
@@ -1193,8 +1193,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 437,
-    "y": -654
+    "x": 520,
+    "y": -780
   },
   "empireAdministration-compagnieRoyale": {
     "id": "empireAdministration",
@@ -1211,8 +1211,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 654,
-    "y": -655,
+    "x": 780,
+    "y": -780,
     "attr": {
       "index": 3
     }
@@ -1232,8 +1232,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 872,
-    "y": -110,
+    "x": 1040,
+    "y": -130,
     "attr": {
       "index": 3
     }
@@ -1253,8 +1253,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 873,
-    "y": 107
+    "x": 1040,
+    "y": 130
   },
   "empireAdministration-seaPeople": {
     "id": "empireAdministration",
@@ -1271,8 +1271,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 654,
-    "y": 654,
+    "x": 780,
+    "y": 780,
     "attr": {
       "index": 3
     }
@@ -1292,8 +1292,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 436,
-    "y": 653
+    "x": 520,
+    "y": 780
   },
   "manufactoryFortification": {
     "id": "manufactoryFortification",
@@ -1312,8 +1312,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": 108,
-    "y": 582
+    "x": 130,
+    "y": 650
   },
   "efficientShipping": {
     "id": "efficientShipping",
@@ -1332,8 +1332,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": -110,
-    "y": 581
+    "x": -130,
+    "y": 650
   },
   "refinedSpecializedMaterialProduction-dominionOfRempah": {
     "id": "refinedSpecializedMaterialProduction",
@@ -1350,8 +1350,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -437,
-    "y": 653
+    "x": -520,
+    "y": 780
   },
   "empireAdministration-dominionOfRempah": {
     "id": "empireAdministration",
@@ -1368,8 +1368,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -655,
-    "y": 654,
+    "x": -780,
+    "y": 780,
     "attr": {
       "index": 3
     }
@@ -1389,8 +1389,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -873,
-    "y": -109
+    "x": -1040,
+    "y": -130
   },
   "empireAdministration-dutchMerchantCompany": {
     "id": "empireAdministration",
@@ -1407,8 +1407,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -874,
-    "y": 108,
+    "x": -1040,
+    "y": 130,
     "attr": {
       "index": 3
     }
@@ -1428,8 +1428,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -437,
-    "y": -656
+    "x": -520,
+    "y": -780
   },
   "empireAdministration-confederationOfUngwana": {
     "id": "empireAdministration",
@@ -1446,8 +1446,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -656,
-    "y": -655,
+    "x": -780,
+    "y": -780,
     "attr": {
       "index": 3
     }
@@ -1471,8 +1471,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelm",
-    "x": -1,
-    "y": -728
+    "x": 0,
+    "y": -780
   },
   "processBreakthrough-refinedSpecialized-compagnieRoyale": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -1491,8 +1491,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 328,
-    "y": -654
+    "x": 390,
+    "y": -780
   },
   "exoticMaterialProduction": {
     "id": "exoticMaterialProduction",
@@ -1509,8 +1509,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 436,
-    "y": -763
+    "x": 520,
+    "y": -910
   },
   "goldSkullGinProduction": {
     "id": "goldSkullGinProduction",
@@ -1527,8 +1527,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 764,
-    "y": -654
+    "x": 910,
+    "y": -780
   },
   "manufactoryExpansion-compagnieRoyale": {
     "id": "manufactoryExpansion",
@@ -1545,8 +1545,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 656,
-    "y": -766,
+    "x": 780,
+    "y": -910,
     "attr": {
       "index": 1
     }
@@ -1566,8 +1566,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 873,
-    "y": -218
+    "x": 1040,
+    "y": -260
   },
   "manufactoryExpansion-clanOfFara-3": {
     "id": "manufactoryExpansion",
@@ -1584,8 +1584,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 983,
-    "y": -111,
+    "x": 1170,
+    "y": -130,
     "attr": {
       "index": 1
     }
@@ -1606,7 +1606,7 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 982,
+    "x": 1170,
     "y": 0
   },
   "exoticMaterialProduction-clanOfFara": {
@@ -1624,8 +1624,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 981,
-    "y": 108
+    "x": 1170,
+    "y": 130
   },
   "processBreakthrough-refinedSpecialized-clanOfFara": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -1644,8 +1644,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 872,
-    "y": 216
+    "x": 1040,
+    "y": 260
   },
   "carvedImperialJadeProduction": {
     "id": "carvedImperialJadeProduction",
@@ -1662,8 +1662,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 764,
-    "y": 654
+    "x": 910,
+    "y": 780
   },
   "manufactoryExpansion-seaPeople": {
     "id": "manufactoryExpansion",
@@ -1680,8 +1680,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 655,
-    "y": 761,
+    "x": 780,
+    "y": 910,
     "attr": {
       "index": 1
     }
@@ -1702,8 +1702,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 545,
-    "y": 763
+    "x": 650,
+    "y": 910
   },
   "processBreakthrough-refinedSpecialized": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -1722,8 +1722,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 326,
-    "y": 652
+    "x": 390,
+    "y": 780
   },
   "exoticMaterialProduction-seaPeople": {
     "id": "exoticMaterialProduction",
@@ -1740,8 +1740,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 435,
-    "y": 763
+    "x": 520,
+    "y": 910
   },
   "territorialDominance": {
     "id": "territorialDominance",
@@ -1758,8 +1758,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": 109,
-    "y": 691
+    "x": 130,
+    "y": 780
   },
   "empireAdministration-theHelmEmpire-5": {
     "id": "empireAdministration",
@@ -1778,7 +1778,7 @@
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
     "x": 0,
-    "y": 582,
+    "y": 650,
     "attr": {
       "index": 8
     }
@@ -1798,8 +1798,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": -109,
-    "y": 690
+    "x": -130,
+    "y": 780
   },
   "processBreakthrough-refinedSpecialized-dominionOfRempah": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -1818,8 +1818,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -328,
-    "y": 653
+    "x": -390,
+    "y": 780
   },
   "exoticMaterialProduction-dominionOfRempah": {
     "id": "exoticMaterialProduction",
@@ -1836,8 +1836,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -438,
-    "y": 763
+    "x": -520,
+    "y": 910
   },
   "upgradePartProduction-dominionOfRempah": {
     "id": "upgradePartProduction",
@@ -1855,8 +1855,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -546,
-    "y": 763
+    "x": -650,
+    "y": 910
   },
   "manufactoryExpansion-dominionOfRempah-3": {
     "id": "manufactoryExpansion",
@@ -1873,8 +1873,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -654,
-    "y": 760,
+    "x": -780,
+    "y": 910,
     "attr": {
       "index": 1
     }
@@ -1894,8 +1894,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -764,
-    "y": 655
+    "x": -910,
+    "y": 780
   },
   "processBreakthrough-refinedSpecialized-dutchMerchantCompany": {
     "id": "processBreakthrough-refinedSpecialized",
@@ -1914,8 +1914,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -874,
-    "y": -218
+    "x": -1040,
+    "y": -260
   },
   "exoticMaterialProduction-dutchMerchantCompany": {
     "id": "exoticMaterialProduction",
@@ -1932,8 +1932,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -982,
-    "y": -108
+    "x": -1170,
+    "y": -130
   },
   "silverSnuffProduction": {
     "id": "silverSnuffProduction",
@@ -1950,8 +1950,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -874,
-    "y": 217
+    "x": -1040,
+    "y": 260
   },
   "manufactoryExpansion-dutchMerchantCompany-3": {
     "id": "manufactoryExpansion",
@@ -1968,8 +1968,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -980,
-    "y": 107,
+    "x": -1170,
+    "y": 130,
     "attr": {
       "index": 1
     }
@@ -1991,8 +1991,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -347,
-    "y": -657
+    "x": -390,
+    "y": -780
   },
   "exoticMaterialProduction-confederationOfUngwana": {
     "id": "exoticMaterialProduction",
@@ -2009,8 +2009,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -438,
-    "y": -764
+    "x": -520,
+    "y": -910
   },
   "upgradePartProduction-confederationOfUngwana": {
     "id": "upgradePartProduction",
@@ -2028,8 +2028,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -547,
-    "y": -710
+    "x": -650,
+    "y": -910
   },
   "manufactoryExpansion-confederationOfUngwana-3": {
     "id": "manufactoryExpansion",
@@ -2046,8 +2046,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -651,
-    "y": -764,
+    "x": -780,
+    "y": -910,
     "attr": {
       "index": 1
     }
@@ -2067,8 +2067,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 435,
-    "y": -872
+    "x": 520,
+    "y": -1040
   },
   "dependableLaborers": {
     "id": "dependableLaborers",
@@ -2085,8 +2085,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 654,
-    "y": -874
+    "x": 780,
+    "y": -1040
   },
   "dependableLaborers-clanOfFara": {
     "id": "dependableLaborers",
@@ -2103,8 +2103,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 1091,
-    "y": -109
+    "x": 1300,
+    "y": -130
   },
   "clanOfFaraDominance": {
     "id": "clanOfFaraDominance",
@@ -2121,8 +2121,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 1090,
-    "y": 108
+    "x": 1300,
+    "y": 130
   },
   "dependableLaborers-seaPeople": {
     "id": "dependableLaborers",
@@ -2139,8 +2139,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 654,
-    "y": 870
+    "x": 780,
+    "y": 1040
   },
   "seaPeopleDominance": {
     "id": "seaPeopleDominance",
@@ -2157,8 +2157,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "seaPeople",
-    "x": 436,
-    "y": 870
+    "x": 520,
+    "y": 1040
   },
   "empireAdministration-theHelmEmpire-3": {
     "id": "empireAdministration",
@@ -2175,8 +2175,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": 108,
-    "y": 799,
+    "x": 130,
+    "y": 910,
     "attr": {
       "index": 8
     }
@@ -2196,8 +2196,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "theHelmEmpire",
-    "x": -110,
-    "y": 799,
+    "x": -130,
+    "y": 910,
     "attr": {
       "index": 9
     }
@@ -2217,8 +2217,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -438,
-    "y": 871
+    "x": -520,
+    "y": 1040
   },
   "dependableLaborers-dominionOfRempah": {
     "id": "dependableLaborers",
@@ -2235,8 +2235,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -656,
-    "y": 870
+    "x": -780,
+    "y": 1040
   },
   "dutchMerchantCompanyDominance": {
     "id": "dutchMerchantCompanyDominance",
@@ -2253,8 +2253,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -1092,
-    "y": -108
+    "x": -1300,
+    "y": -130
   },
   "dependableLaborers-dutchMerchantCompany": {
     "id": "dependableLaborers",
@@ -2272,8 +2272,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -1092,
-    "y": 108
+    "x": -1300,
+    "y": 130
   },
   "confederationOfUngwanaDominance": {
     "id": "confederationOfUngwanaDominance",
@@ -2290,8 +2290,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -437,
-    "y": -873
+    "x": -520,
+    "y": -1040
   },
   "dependableLaborers-confederationOfUngwana": {
     "id": "dependableLaborers",
@@ -2308,8 +2308,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "confederationOfUngwana",
-    "x": -656,
-    "y": -874
+    "x": -780,
+    "y": -1040
   },
   "ascensionModuleProduction": {
     "id": "ascensionModuleProduction",
@@ -2327,8 +2327,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "compagnieRoyale",
-    "x": 545,
-    "y": -982
+    "x": 650,
+    "y": -1170
   },
   "ascensionModuleProduction-clanOfFara": {
     "id": "ascensionModuleProduction",
@@ -2346,7 +2346,7 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "clanOfFara",
-    "x": 1198,
+    "x": 1430,
     "y": 0
   },
   "ascensionModuleProduction-dominionOfRempah": {
@@ -2365,8 +2365,8 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dominionOfRempah",
-    "x": -546,
-    "y": 982
+    "x": -650,
+    "y": 1170
   },
   "ascensionModuleProduction-dutchMerchantCompany": {
     "id": "ascensionModuleProduction",
@@ -2383,7 +2383,7 @@
     "lastUpdated": "2025-09-10",
     "season": "ascentIntoChaos",
     "type": "dutchMerchantCompany",
-    "x": -1201,
+    "x": -1430,
     "y": 0
   }
 }
