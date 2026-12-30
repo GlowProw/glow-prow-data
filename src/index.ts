@@ -9,6 +9,7 @@ export {Modifications, Modification} from "./entity/Modifications";
 export {Ultimates, Ultimate} from "./entity/Ultimates"
 export {Cosmetics, Cosmetic} from "./entity/Cosmetics"
 export {Sets, Set} from "./entity/Sets"
+export {Links, type LinkTargets, type LinkKind} from "./entity/internal/Links"
 export {TreasureMaps, TreasureMap} from "./entity/TreasureMaps"
 export {MapLocations, MapLocation} from "./entity/MapLocations"
 export {Npcs, Npc} from "./entity/Npcs"
